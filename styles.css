@@ -1,0 +1,53 @@
+:root{
+  --bg:#fbfbfb;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#6b4226;
+  --text:#0f172a;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+  color:var(--text);
+  background:var(--bg);
+}
+
+.container{max-width:1000px;margin:0 auto;padding:1rem}
+.site-header{background:linear-gradient(180deg, rgba(107,66,38,0.06), transparent);padding:1.25rem 0}
+.site-header h1{font-family:'Playfair Display', serif;margin:0;font-size:1.75rem}
+.tagline{margin:0.25rem 0;color:var(--muted)}
+.nav{list-style:none;padding:0;margin:0;display:flex;gap:0.5rem}
+.nav a{color:var(--accent);text-decoration:none;font-weight:600}
+.actions button{background:transparent;border:1px solid rgba(0,0,0,0.06);padding:0.35rem 0.6rem;border-radius:8px;cursor:pointer}
+
+.hero{display:grid;grid-template-columns:180px 1fr;gap:1rem;align-items:center;margin:1rem 0}
+.hero-img{width:100%;max-width:180px;border-radius:8px;object-fit:cover;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+.hero-text h2{font-family:'Playfair Display',serif;margin:0 0 0.25rem 0;font-size:1.25rem}
+.hero-text p{margin:0 0 0.5rem 0}
+.cta{display:inline-block;padding:0.5rem 0.8rem;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none}
+
+.card{background:var(--card);padding:1rem;margin:1rem 0;border-radius:12px;box-shadow:0 4px 20px rgba(15,23,42,0.04)}
+.facts dl{display:grid;grid-template-columns:120px 1fr;gap:0.25rem}
+.works-list{padding-left:1rem}
+.small{font-size:0.9rem;color:var(--muted)}
+.muted{color:var(--muted)}
+
+#searchWorks{width:100%;padding:0.5rem;border-radius:8px;border:1px solid rgba(15,23,42,0.06);margin-bottom:0.75rem}
+.timeline{padding-left:1.2rem}
+.site-footer{padding:1rem 0;color:var(--muted);font-size:0.95rem}
+
+/* Mörkt läge */
+:root[data-theme='dark']{
+  --bg:#0b1220;--card:#07101a;--muted:#94a3b8;--accent:#f3d3b8;--text:#e6eef8
+}
+:root[data-theme='dark'] .cta{background:#f3d3b8;color:#0b1220}
+
+/* Responsiv */
+@media (max-width:700px){
+  .hero{grid-template-columns:1fr}
+  .hero-img{max-width:220px;margin:0 auto}
+  .nav{flex-wrap:wrap}
+}

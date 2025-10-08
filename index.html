@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selma Lagerlöf — Liv & Verk</title>
+  <meta name="description" content="En enkel och vacker presentationssida om Selma Lagerlöf: biografi, verk, citat och resurser.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Selma Lagerlöf</h1>
+      <p class="tagline">Författare, första kvinnan att motta Nobelpriset i litteratur (1909)</p>
+      <nav aria-label="Huvudnavigering">
+        <ul class="nav">
+          <li><a href="#about">Om</a></li>
+          <li><a href="#works">Verk</a></li>
+          <li><a href="#quotes">Citat</a></li>
+          <li><a href="#timeline">Tidslinje</a></li>
+          <li><a href="#resources">Källor</a></li>
+        </ul>
+      </nav>
+      <div class="actions">
+        <button id="themeToggle" aria-pressed="false" title="Växla mörkt/ljust läge">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="hero" class="hero">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Selma_Lagerlof_%281855-1940%29.png" alt="Porträtt av Selma Lagerlöf" class="hero-img">
+      <div class="hero-text">
+        <h2>En röst från Värmland</h2>
+        <p>Selma Ottilia Lovisa Lagerlöf (20 november 1858 — 16 mars 1940) var en svensk författare känd för sina varma, fantasiska och moraliskt kraftfulla berättelser. Hon blev 1909 den första kvinnan och första svensken att få Nobelpriset i litteratur.</p>
+        <p><a class="cta" href="#about">Läs mer om Selma</a></p>
+      </div>
+    </section>
+
+    <section id="about" class="card">
+      <h3>Om Selma</h3>
+      <p>Selma Lagerlöf föddes på Mårbacka i Värmland. Hennes skrivande kombinerar lokala miljöer och folksägner med ett starkt moraliskt patos. Hon skrev bland annat <em>Nils Holgerssons underbara resa genom Sverige</em>, <em>Gösta Berlings saga</em> och flera andra romaner och noveller som blivit klassiker i svensk litteratur.</p>
+      <div class="facts">
+        <dl>
+          <dt>Född</dt><dd>20 november 1858, Mårbacka, Värmland</dd>
+          <dt>Avliden</dt><dd>16 mars 1940, Mårbacka</dd>
+          <dt>Nobelpris</dt><dd>1909 i litteratur</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="works" class="card">
+      <h3>Utvalda verk</h3>
+      <input id="searchWorks" type="search" placeholder="Sök verk (t.ex. Nils Holgersson)" aria-label="Sök verk">
+      <ul id="worksList" class="works-list">
+        <li data-title="Gösta Berlings saga"><strong>Gösta Berlings saga</strong> (1891) — Debutroman och genomslag.</li>
+        <li data-title="Nils Holgerssons underbara resa genom Sverige"><strong>Nils Holgerssons underbara resa genom Sverige</strong> (1906–1907) — Klassisk barnbok och skolbok.</li>
+        <li data-title="Jerusalem"><strong>Jerusalem</strong> (1901–1902) — Roman om tro och utvandring.</li>
+        <li data-title="Tösen från Stormyrtorpet"><strong>Tösen från Stormyrtorpet</strong> (1908) — Novell/novellsamling.</li>
+        <li data-title="Thelma"><strong>Thelma</strong> (1904) — Roman med mystiska inslag.</li>
+      </ul>
+      <p class="small">Tips: börja med <em>Gösta Berlings saga</em> eller <em>Nils Holgerssons underbara resa genom Sverige</em>.</p>
+    </section>
+
+    <section id="quotes" class="card">
+      <h3>Citat</h3>
+      <blockquote aria-live="polite">"Att få leva är att våga, att vandra med öppna ögon." — <cite>Selma Lagerlöf</cite></blockquote>
+      <button id="nextQuote">Nästa citat</button>
+      <p id="quoteAttribution" class="muted">— Ur Selmas brev</p>
+    </section>
+
+    <section id="timeline" class="card">
+      <h3>Tidslinje</h3>
+      <ol class="timeline">
+        <li><time>1858</time> Föddes på Mårbacka.</li>
+        <li><time>1891</time> Utkom <em>Gösta Berlings saga</em>.</li>
+        <li><time>1909</time> Fick Nobelpriset i litteratur.</li>
+        <li><time>1940</time> Avled på Mårbacka.</li>
+      </ol>
+    </section>
+
+    <section id="resources" class="card">
+      <h3>Fördjupning & Länkar</h3>
+      <ul>
+        <li><a href="https://sok.riksarkivet.se/" target="_blank" rel="noopener">Svenska arkiv (sök originalkällor)</a></li>
+        <li><a href="https://www.nobelprize.org/" target="_blank" rel="noopener">Nobelprize.org — Nobelpriset i litteratur 1909</a></li>
+        <li><a href="https://sv.wikipedia.org/wiki/Selma_Lagerl%C3%B6f" target="_blank" rel="noopener">Wikipedia (sv) — Selma Lagerlöf</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Skapad som ett litet projekt — fri att använda och bygga vidare på. Innehåll är avsiktligt kortfattat; för akademisk användning, kontrollera primära källor.</p>
+      <p class="muted">© Mårbacka-inspirerat</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
